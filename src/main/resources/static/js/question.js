@@ -55,7 +55,7 @@
                 tags.appendChild(chip);
             });
             Interview.fillProse(document.getElementById("question-body"), question.question);
-            Interview.fillProse(document.getElementById("solution-body"), question.solution);
+            Interview.fillProse(document.getElementById("solution-body"), question.solution, { points: true, leadBold: true });
             document.getElementById("code-language").textContent = question.codeLanguage || "Plain Text";
             Interview.renderCode(document.getElementById("code-block"), question.codeExample, question.codeLanguage);
             const solution = document.getElementById("solution");
