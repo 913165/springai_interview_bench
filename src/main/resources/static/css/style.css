@@ -115,7 +115,8 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.02e
     border-right: 1px solid var(--line);
     display: flex;
     flex-direction: column;
-    gap: 28px;
+    gap: 22px;
+    overflow-y: auto;
 }
 
 .brand, .brand-lockup {
@@ -162,7 +163,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.02e
     color: var(--nav);
     font-weight: 700;
     text-align: left;
-    padding: 10px 12px;
+    padding: 5px 12px;
     border-radius: 12px;
     cursor: pointer;
 }
