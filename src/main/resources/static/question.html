@@ -80,11 +80,14 @@
             </div>
         </header>
         <div class="reader-columns">
-            <div class="prose question-pane" id="question-body"></div>
+            <section class="question-card">
+                <p class="pane-label">Interview question</p>
+                <div class="prose question-pane" id="question-body"></div>
+            </section>
             <section class="solution" id="solution" hidden>
                 <div class="solution-layout">
-                    <div>
-                        <h2>Solution</h2>
+                    <div class="answer-card">
+                        <p class="pane-label">Model answer</p>
                         <div class="prose" id="solution-body"></div>
                     </div>
                     <div class="code-panel">
